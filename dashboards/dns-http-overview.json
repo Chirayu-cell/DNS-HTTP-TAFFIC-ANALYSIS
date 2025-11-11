@@ -1,0 +1,9 @@
+
+{
+  "label": "DNS & HTTP Overview",
+  "description": "Combined view of DNS and HTTP anomalies",
+  "visualizations": [
+    {"type": "table", "title": "Suspicious DNS Queries", "search": "index=dns | stats count by query, src_ip"},
+    {"type": "line", "title": "HTTP Status Codes Over Time", "search": "index=http | timechart count by status_code span=1h"}
+  ]
+}

@@ -1,0 +1,1 @@
+index=http sourcetype=http_logs | stats count by uri_path, user_agent | where like(user_agent, "%python%") OR like(user_agent, "%curl%")

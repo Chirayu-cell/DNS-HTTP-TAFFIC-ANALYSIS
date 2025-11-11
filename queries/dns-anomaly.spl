@@ -1,0 +1,1 @@
+index=dns sourcetype=dns_logs | stats count by query, src_ip | lookup threatintel_domains domain AS query OUTPUT severity | where severity="high"

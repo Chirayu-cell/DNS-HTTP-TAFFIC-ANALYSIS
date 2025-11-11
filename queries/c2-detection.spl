@@ -1,0 +1,1 @@
+index=dns OR index=http | transaction src_ip maxspan=30s | search query IN [inputlookup threatintel_domains where threat_type="c2"]
